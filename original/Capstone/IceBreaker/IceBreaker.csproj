@@ -1,0 +1,229 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{22453714-265C-4E98-AB96-4A7A60E954D8}</ProjectGuid>
+    <ProjectTypeGuids>{6D335F3A-9D43-41b4-9D22-F6F17C4BE596};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>IceBreaker</RootNamespace>
+    <AssemblyName>IceBreaker</AssemblyName>
+    <XnaFrameworkVersion>v2.0</XnaFrameworkVersion>
+    <XnaPlatform>Windows</XnaPlatform>
+    <XnaCrossPlatformGroupID>e848fb41-3ff5-42b7-9ad6-64a3347e5581</XnaCrossPlatformGroupID>
+    <ApplicationIcon>icebreaker.ico</ApplicationIcon>
+    <Thumbnail>
+    </Thumbnail>
+    <StartupObject>
+    </StartupObject>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <PublishUrl>http://localhost/IceBreaker/</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\x86\Debug</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\x86\Release</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Xna.Framework, Version=2.0.0.0, Culture=neutral, PublicKeyToken=6d5c3888ef60e27d, processorArchitecture=x86">
+      <Private>False</Private>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="Microsoft.Xna.Framework.Game, Version=2.0.0.0, Culture=neutral, PublicKeyToken=6d5c3888ef60e27d, processorArchitecture=MSIL">
+      <Private>False</Private>
+      <SpecificVersion>True</SpecificVersion>
+    </Reference>
+    <Reference Include="mscorlib">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ActionInitializer.cs" />
+    <Compile Include="ActionListener.cs" />
+    <Compile Include="ActionListeners\ExitActionListener.cs" />
+    <Compile Include="ActionListeners\GameTypeChangedListener.cs" />
+    <Compile Include="ActionListeners\LevelSelectedActionListener.cs" />
+    <Compile Include="ActionListeners\DemoActionListener.cs" />
+    <Compile Include="ActionListeners\CreditsActionListener.cs" />
+    <Compile Include="ActionListeners\MainMenuActionListener.cs" />
+    <Compile Include="ActionListeners\PlayerCountChangedListener.cs" />
+    <Compile Include="ActionListeners\PlayerSetupActionListener.cs" />
+    <Compile Include="ActionListeners\PlayerSetupListener.cs" />
+    <Compile Include="ActionListeners\RandomLevelActionListener.cs" />
+    <Compile Include="ActionListeners\LevelGridActionListener.cs" />
+    <Compile Include="ActionListeners\InGameActionListener.cs" />
+    <Compile Include="AdvancedConsole.cs" />
+    <Compile Include="AnimatedTexture.cs" />
+    <Compile Include="Backgrounds\IBackground.cs" />
+    <Compile Include="Backgrounds\DefaultBackground.cs" />
+    <Compile Include="Backgrounds\MovingBackground.cs" />
+    <Compile Include="Backgrounds\MultiBackground.cs" />
+    <Compile Include="Bullet.cs" />
+    <Compile Include="Camera.cs" />
+    <Compile Include="CameraController\ICameraController.cs" />
+    <Compile Include="CameraController\MouseCameraController.cs" />
+    <Compile Include="CameraController\RobotCameraController.cs" />
+    <Compile Include="CameraController\XBoxCameraController.cs" />
+    <Compile Include="Engine\ClientEngine.cs" />
+    <Compile Include="Engine\Engine.cs" />
+    <Compile Include="Engine\Geometry\AndNode.cs" />
+    <Compile Include="Engine\Geometry\AndNotNode.cs" />
+    <Compile Include="Engine\Geometry\AndOrNode.cs" />
+    <Compile Include="Engine\Geometry\Circle.cs" />
+    <Compile Include="Engine\Geometry\ComplexShape.cs" />
+    <Compile Include="Engine\Geometry\Edge.cs" />
+    <Compile Include="Engine\Geometry\LeafNode.cs" />
+    <Compile Include="Engine\Geometry\OrNode.cs" />
+    <Compile Include="Engine\Geometry\Polygon.cs" />
+    <Compile Include="Engine\Geometry\Shape.cs" />
+    <Compile Include="Engine\Geometry\Vertex.cs" />
+    <Compile Include="Engine\LocalClient.cs" />
+    <Compile Include="Engine\Physics\CollisionType.cs" />
+    <Compile Include="Engine\Physics\GridIndexTranslation.cs" />
+    <Compile Include="Engine\Physics\PhysicsEngine.cs" />
+    <Compile Include="Engine\Player.cs" />
+    <Compile Include="Engine\ServerEngine.cs" />
+    <Compile Include="Engine\ServerEngineListener.cs" />
+    <Compile Include="Engine\Task\MoveGameObjectTask.cs" />
+    <Compile Include="Engine\Task\NewMobileObjectTask.cs" />
+    <Compile Include="Engine\Task\PhysicsTask.cs" />
+    <Compile Include="Engine\Task\PhysicsTaskType.cs" />
+    <Compile Include="Engine\Task\PyramidDamagedTask.cs" />
+    <Compile Include="Engine\Task\PyramidDestroyedTask.cs" />
+    <Compile Include="Engine\Task\SeekerDestroyedTask.cs" />
+    <Compile Include="Engine\Task\ServerTask.cs" />
+    <Compile Include="Engine\Task\ServerTaskType.cs" />
+    <Compile Include="Engine\Task\ShipDestroyedTask.cs" />
+    <Compile Include="Engine\Task\TileSucksYouInTask.cs" />
+    <Compile Include="Engine\Task\TileTurnsIntoHoleTask.cs" />
+    <Compile Include="GameComponent.cs" />
+    <Compile Include="GameComponent2D.cs" />
+    <Compile Include="GameComponent3D.cs" />
+    <Compile Include="GameType.cs" />
+    <Compile Include="IDrawable.cs" />
+    <Compile Include="GameObject.cs" />
+    <Compile Include="GameParameters.cs" />
+    <Compile Include="GameState.cs" />
+    <Compile Include="Cursor\Cursor.cs" />
+    <Compile Include="Cursor\ICursorController.cs" />
+    <Compile Include="Cursor\MouseController.cs" />
+    <Compile Include="Cursor\XBoxController.cs" />
+    <Compile Include="Initialization\SceneBuilder.cs" />
+    <Compile Include="IUpdatable.cs" />
+    <Compile Include="Level\GameStatus.cs" />
+    <Compile Include="Level\Level.cs" />
+    <Compile Include="Level\LevelDescription.cs" />
+    <Compile Include="Level\LevelGrid.cs" />
+    <Compile Include="Level\LevelGridReader.cs" />
+    <Compile Include="Level\MusicType.cs" />
+    <Compile Include="Level\ObjectType.cs" />
+    <Compile Include="Level\TerrainModelType.cs" />
+    <Compile Include="Level\TerrainType.cs" />
+    <Compile Include="LoadingDot.cs" />
+    <Compile Include="MenuItem.cs" />
+    <Compile Include="MenuOptions.cs" />
+    <Compile Include="MyRandom.cs" />
+    <Compile Include="ActionListeners\OptionsActionListener.cs" />
+    <Compile Include="PlayerInformation\PlayerLevelData.cs" />
+    <Compile Include="PlayerInput\AIPlayer.cs" />
+    <Compile Include="PlayerInput\IPlayer.cs" />
+    <Compile Include="PlayerInput\KeyboardPlayer.cs" />
+    <Compile Include="PlayerInput\PlayerMonitor\PlayerMonitor.cs" />
+    <Compile Include="PlayerInput\PlayerMonitor\PlayerMonitorListener.cs" />
+    <Compile Include="PlayerInput\XBoxPlayer.cs" />
+    <Compile Include="PlayerShip.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="IceBreaker.cs" />
+    <Compile Include="Rendering\BottomMenu.cs" />
+    <Compile Include="Rendering\CenteredSprite.cs" />
+    <Compile Include="Rendering\FancyMenuItem.cs" />
+    <Compile Include="Rendering\GlowingLabel.cs" />
+    <Compile Include="Rendering\GraphicsPrimitives.cs" />
+    <Compile Include="Rendering\LevelGridRenderer.cs" />
+    <Compile Include="Rendering\LevelRendering\LevelRenderer.cs" />
+    <Compile Include="Rendering\ParticleEngine.cs" />
+    <Compile Include="Rendering\SelectableText.cs" />
+    <Compile Include="Rendering\ThreeStateButton.cs" />
+    <Compile Include="Scene.cs" />
+    <Compile Include="Seekers\AIFunctions.cs" />
+    <Compile Include="Seekers\Chameleon.cs" />
+    <Compile Include="Seekers\Cyanide.cs" />
+    <Compile Include="Seekers\Limey.cs" />
+    <Compile Include="Seekers\Lurker.cs" />
+    <Compile Include="Seekers\Meanie.cs" />
+    <Compile Include="Seekers\Pinko.cs" />
+    <Compile Include="Seekers\Seeker.cs" />
+    <Compile Include="Seekers\SeekerType.cs" />
+    <Compile Include="Seekers\Yeller.cs" />
+    <Compile Include="Seekers\Zombie.cs" />
+    <Compile Include="VectorConverter.cs" />
+    <Compile Include="ViewportConstants.cs" />
+    <Compile Include="XConsole.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Game.ico" />
+    <Content Include="GameThumbnail.png" />
+    <Content Include="icebreaker.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <NestedContentProject Include="Content\Content.contentproj">
+      <Project>2eafc1b1-fbc7-4738-a708-bfe6439ec66d</Project>
+      <Visible>False</Visible>
+    </NestedContentProject>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram1.cd" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\XNA Game Studio\v2.0\Microsoft.Xna.GameStudio.Common.targets" />
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\XNA Game Studio\v2.0\Microsoft.Xna.GameStudio.NestedContent.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
